@@ -32,7 +32,7 @@ A few Server Side Technologies are ASP, PHP, Python. These languages allows the 
 
 **What is the purpose of a database in a web application?**
 
-A database is important to store records in tables. Web applications are able to interact with that data, for example, create, read, update and delete records or tables.
+A database is important to store records in tables. Web applications are able to interact with those records, for example, create, read, update and delete data or tables.
 
 ## Question 5 (4 marks)
 
