@@ -14,7 +14,9 @@ their enrolled course details on the one page/view
 
 ## Task 3 (4 marks) Overposting
 
-Over-posting is an attack used on Websites that involve some sort of model-binding to a request. It might be used to set values on the server that a developer did not expect to be set. This can be prevented by using the BindAttribute on the action method.
+Over-posting is an attack used on Websites that involve some sort of model-binding to a request. It might be used to set values on the server that a developer did not expect to be set.
+
+This can be prevented by using the BindAttribute on the action method.
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
