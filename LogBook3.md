@@ -10,7 +10,12 @@ ASP.NET Scaffolding is an automatic code generation framework for Web Applicatio
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/tree/main/ContosoUniversity
+
+**NOT WORKING AS EXPECTED**
+
+[[https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/blob/main/screenshots/LogBook3Task4/studendetails.PNG]]
+[[https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/blob/main/screenshots/LogBook3Task4/studentdetailsnotworking.PNG]]
 
 ## Task 3 (4 marks) Overposting
 
@@ -29,4 +34,14 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/tree/main/ContosoUniversity
+
+[[https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/blob/main/screenshots/LogBook3Task4/indexaz.PNG]]
+[[https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/blob/main/screenshots/LogBook3Task4/indexpage2.PNG]]
+[[https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/blob/main/screenshots/LogBook3Task4/indexlastpage.PNG]]
+[[https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/blob/main/screenshots/LogBook3Task4/indexza.PNG]]
+[[https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/blob/main/screenshots/LogBook3Task4/filterjose.PNG]]
+[[https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/blob/main/screenshots/LogBook3Task4/studentpaging.PNG]]
+**NOT WORKING AS EXPECTED**
+[[https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/blob/main/screenshots/LogBook3Task4/studendetails.PNG]]
+[[https://github.com/BNU-550/asp-razor-currencyconverter-MarioGomezGit/blob/main/screenshots/LogBook3Task4/studentdetailsnotworking.PNG]]
